@@ -1,4 +1,5 @@
 ### Hi there, I'm Jessie 👋
+![IMG_2673(1)](https://github.com/user-attachments/assets/69539dc7-d290-4016-b5dd-b697131a4c60)
 
 **Farmer | IoT Support Specialist | Aspiring AgTech Developer**
 
